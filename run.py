@@ -10,6 +10,8 @@ import sys
 import os
 import io
 
+import utils.transport
+import utils.session
 def setup_logger(log_file):
     """Configures the Python logger to write to the specified file."""
     logger = logging.getLogger('MLOpsTask')
